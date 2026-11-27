@@ -1,0 +1,13 @@
+# Temporary and backup files
+*.bak
+*.tmp
+*.autosave
+*.old
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
